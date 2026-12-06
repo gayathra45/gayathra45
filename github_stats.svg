@@ -182,7 +182,7 @@
 
     <!-- Primary Highlight Stat: Total Commits (2026) -->
     <g transform="translate(20, 56)">
-      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,659</text>
+      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,632</text>
       <text id="commits-year-lbl" x="0" y="16" class="sub-stat-lbl">COMMITS IN 2026</text>
     </g>
 
@@ -238,15 +238,15 @@
 
     <!-- Hero Total Contributions Counter -->
     <g transform="translate(20, 68)">
-      <text id="all-time-val" x="0" y="0" class="hero-num">1,807</text>
+      <text id="all-time-val" x="0" y="0" class="hero-num">1,780</text>
       <text x="0" y="18" class="sub-stat-lbl">ALL-TIME CONTRIBUTIONS <tspan fill="#475569">·</tspan> <tspan fill="#64748B">SINCE OCT 2022</tspan></text>
     </g>
 
     <!-- Animated Real Activity Sparkline Wave (y=96..136) -->
     <g transform="translate(20, 96)">
-      <path id="spark-fill-path" d="M 0,30.2 C 10.3,30.2 10.3,33 20.7,33 C 31.1,33 31.1,33 41.5,33 C 51.9,33 51.9,32.6 62.2,32.6 C 72.6,32.6 72.6,29.9 82.9,29.9 C 93.3,29.9 93.3,31.1 103.6,31.1 C 114,31.1 114,26.9 124.4,26.9 C 134.8,26.9 134.8,20.2 145.1,20.2 C 155.4,20.2 155.4,32.1 165.8,32.1 C 176.2,32.1 176.2,21 186.5,21 C 196.9,21 196.9,27 207.3,27 C 217.7,27 217.7,5 228,5 L 228,36 L 0,36 Z" fill="url(#sparkFill)" />
-      <path id="spark-line-path" d="M 0,30.2 C 10.3,30.2 10.3,33 20.7,33 C 31.1,33 31.1,33 41.5,33 C 51.9,33 51.9,32.6 62.2,32.6 C 72.6,32.6 72.6,29.9 82.9,29.9 C 93.3,29.9 93.3,31.1 103.6,31.1 C 114,31.1 114,26.9 124.4,26.9 C 134.8,26.9 134.8,20.2 145.1,20.2 C 155.4,20.2 155.4,32.1 165.8,32.1 C 176.2,32.1 176.2,21 186.5,21 C 196.9,21 196.9,27 207.3,27 C 217.7,27 217.7,5 228,5" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" />
-      <path id="spark-pulse-path" class="spark-pulse" d="M 0,30.2 C 10.3,30.2 10.3,33 20.7,33 C 31.1,33 31.1,33 41.5,33 C 51.9,33 51.9,32.6 62.2,32.6 C 72.6,32.6 72.6,29.9 82.9,29.9 C 93.3,29.9 93.3,31.1 103.6,31.1 C 114,31.1 114,26.9 124.4,26.9 C 134.8,26.9 134.8,20.2 145.1,20.2 C 155.4,20.2 155.4,32.1 165.8,32.1 C 176.2,32.1 176.2,21 186.5,21 C 196.9,21 196.9,27 207.3,27 C 217.7,27 217.7,5 228,5" fill="none" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" filter="url(#cyanGlow)" />
+      <path id="spark-fill-path" d="M 0,32.7 C 10.3,32.7 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.7 62.2,32.7 C 72.6,32.7 72.6,25.6 82.9,25.6 C 93.3,25.6 93.3,32.9 103.6,32.9 C 114,32.9 114,22.4 124.4,22.4 C 134.8,22.4 134.8,15.2 145.1,15.2 C 155.4,15.2 155.4,27.9 165.8,27.9 C 176.2,27.9 176.2,15.1 186.5,15.1 C 196.9,15.1 196.9,13.8 207.3,13.8 C 217.7,13.8 217.7,5 228,5 L 228,36 L 0,36 Z" fill="url(#sparkFill)" />
+      <path id="spark-line-path" d="M 0,32.7 C 10.3,32.7 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.7 62.2,32.7 C 72.6,32.7 72.6,25.6 82.9,25.6 C 93.3,25.6 93.3,32.9 103.6,32.9 C 114,32.9 114,22.4 124.4,22.4 C 134.8,22.4 134.8,15.2 145.1,15.2 C 155.4,15.2 155.4,27.9 165.8,27.9 C 176.2,27.9 176.2,15.1 186.5,15.1 C 196.9,15.1 196.9,13.8 207.3,13.8 C 217.7,13.8 217.7,5 228,5" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" />
+      <path id="spark-pulse-path" class="spark-pulse" d="M 0,32.7 C 10.3,32.7 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.7 62.2,32.7 C 72.6,32.7 72.6,25.6 82.9,25.6 C 93.3,25.6 93.3,32.9 103.6,32.9 C 114,32.9 114,22.4 124.4,22.4 C 134.8,22.4 134.8,15.2 145.1,15.2 C 155.4,15.2 155.4,27.9 165.8,27.9 C 176.2,27.9 176.2,15.1 186.5,15.1 C 196.9,15.1 196.9,13.8 207.3,13.8 C 217.7,13.8 217.7,5 228,5" fill="none" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" filter="url(#cyanGlow)" />
       <circle id="spark-end-dot" cx="228" cy="5" r="3" fill="#00D9FF" filter="url(#cyanGlow)">
         <animate attributeName="r" values="2.2;4;2.2" dur="1.8s" repeatCount="indefinite" />
       </circle>
