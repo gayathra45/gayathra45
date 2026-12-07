@@ -182,7 +182,7 @@
 
     <!-- Primary Highlight Stat: Total Commits (2026) -->
     <g transform="translate(20, 56)">
-      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,640</text>
+      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,608</text>
       <text id="commits-year-lbl" x="0" y="16" class="sub-stat-lbl">COMMITS IN 2026</text>
     </g>
 
@@ -238,7 +238,7 @@
 
     <!-- Hero Total Contributions Counter -->
     <g transform="translate(20, 68)">
-      <text id="all-time-val" x="0" y="0" class="hero-num">1,788</text>
+      <text id="all-time-val" x="0" y="0" class="hero-num">1,756</text>
       <text x="0" y="18" class="sub-stat-lbl">ALL-TIME CONTRIBUTIONS <tspan fill="#475569">·</tspan> <tspan fill="#64748B">SINCE OCT 2022</tspan></text>
     </g>
 
