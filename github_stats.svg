@@ -182,7 +182,7 @@
 
     <!-- Primary Highlight Stat: Total Commits (2026) -->
     <g transform="translate(20, 56)">
-      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,643</text>
+      <text id="commits-year-val" x="0" y="0" class="hero-num" style="font-size: 28px;">1,645</text>
       <text id="commits-year-lbl" x="0" y="16" class="sub-stat-lbl">COMMITS IN 2026</text>
     </g>
 
@@ -238,15 +238,15 @@
 
     <!-- Hero Total Contributions Counter -->
     <g transform="translate(20, 68)">
-      <text id="all-time-val" x="0" y="0" class="hero-num">1,791</text>
+      <text id="all-time-val" x="0" y="0" class="hero-num">1,793</text>
       <text x="0" y="18" class="sub-stat-lbl">ALL-TIME CONTRIBUTIONS <tspan fill="#475569">·</tspan> <tspan fill="#64748B">SINCE OCT 2022</tspan></text>
     </g>
 
     <!-- Animated Real Activity Sparkline Wave (y=96..136) -->
     <g transform="translate(20, 96)">
-      <path id="spark-fill-path" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.3 82.9,26.3 C 93.3,26.3 93.3,32.9 103.6,32.9 C 114,32.9 114,23.4 124.4,23.4 C 134.8,23.4 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.3 165.8,28.3 C 176.2,28.3 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.6 207.3,15.6 C 217.7,15.6 217.7,5 228,5 L 228,36 L 0,36 Z" fill="url(#sparkFill)" />
-      <path id="spark-line-path" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.3 82.9,26.3 C 93.3,26.3 93.3,32.9 103.6,32.9 C 114,32.9 114,23.4 124.4,23.4 C 134.8,23.4 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.3 165.8,28.3 C 176.2,28.3 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.6 207.3,15.6 C 217.7,15.6 217.7,5 228,5" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" />
-      <path id="spark-pulse-path" class="spark-pulse" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.3 82.9,26.3 C 93.3,26.3 93.3,32.9 103.6,32.9 C 114,32.9 114,23.4 124.4,23.4 C 134.8,23.4 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.3 165.8,28.3 C 176.2,28.3 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.6 207.3,15.6 C 217.7,15.6 217.7,5 228,5" fill="none" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" filter="url(#cyanGlow)" />
+      <path id="spark-fill-path" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.4 82.9,26.4 C 93.3,26.4 93.3,32.9 103.6,32.9 C 114,32.9 114,23.5 124.4,23.5 C 134.8,23.5 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.4 165.8,28.4 C 176.2,28.4 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.7 207.3,15.7 C 217.7,15.7 217.7,5 228,5 L 228,36 L 0,36 Z" fill="url(#sparkFill)" />
+      <path id="spark-line-path" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.4 82.9,26.4 C 93.3,26.4 93.3,32.9 103.6,32.9 C 114,32.9 114,23.5 124.4,23.5 C 134.8,23.5 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.4 165.8,28.4 C 176.2,28.4 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.7 207.3,15.7 C 217.7,15.7 217.7,5 228,5" fill="none" stroke="#1E293B" stroke-width="1.6" stroke-linecap="round" />
+      <path id="spark-pulse-path" class="spark-pulse" d="M 0,32.8 C 10.3,32.8 10.3,32.9 20.7,32.9 C 31.1,32.9 31.1,32.7 41.5,32.7 C 51.9,32.7 51.9,32.8 62.2,32.8 C 72.6,32.8 72.6,26.4 82.9,26.4 C 93.3,26.4 93.3,32.9 103.6,32.9 C 114,32.9 114,23.5 124.4,23.5 C 134.8,23.5 134.8,16.9 145.1,16.9 C 155.4,16.9 155.4,28.4 165.8,28.4 C 176.2,28.4 176.2,16.8 186.5,16.8 C 196.9,16.8 196.9,15.7 207.3,15.7 C 217.7,15.7 217.7,5 228,5" fill="none" stroke="#00D9FF" stroke-width="2" stroke-linecap="round" filter="url(#cyanGlow)" />
       <circle id="spark-end-dot" cx="228" cy="5" r="3" fill="#00D9FF" filter="url(#cyanGlow)">
         <animate attributeName="r" values="2.2;4;2.2" dur="1.8s" repeatCount="indefinite" />
       </circle>
@@ -258,7 +258,7 @@
       <rect x="0" y="0" width="111" height="76" rx="10" fill="url(#subPillBg)" stroke="#1E293B" stroke-width="0.9" />
       <!-- Flame Vector Icon -->
       <path d="M 18,14 C 18,14 23,18 23,22.5 C 23,25.5 20.8,27.5 18,27.5 C 15.2,27.5 13,25.5 13,22.5 C 13,19.5 15.5,16.5 18,14 Z" fill="none" stroke="#00D9FF" stroke-width="1.3" />
-      <text id="curr-streak-val" x="14" y="47" class="sub-stat-val" fill="#F8FAFC">7 DAYS</text>
+      <text id="curr-streak-val" x="14" y="47" class="sub-stat-val" fill="#F8FAFC">8 DAYS</text>
       <text x="14" y="60" class="sub-stat-lbl">CURRENT STREAK</text>
       <text id="curr-streak-date" x="14" y="71" class="sub-stat-meta">Dec 2 – Present</text>
     </g>
@@ -286,11 +286,11 @@
     <g id="lang-multi-bar" transform="translate(20, 40)">
       <rect x="0" y="0" width="228" height="8" rx="4" fill="#0B0E14" />
       <rect id="lang-seg-1" x="0" y="0" width="151.1" height="8" rx="3" fill="#3178C6" />
-      <rect id="lang-seg-2" x="151.1" y="0" width="32.1" height="8" fill="#F7DF1E" />
-      <rect id="lang-seg-3" x="183.2" y="0" width="24.1" height="8" fill="#E34F26" />
-      <rect id="lang-seg-4" x="207.3" y="0" width="14" height="8" fill="#F59E0B" />
-      <rect id="lang-seg-5" x="221.3" y="0" width="5.2" height="8" fill="#A855F7" />
-      <rect id="lang-seg-6" x="226.5" y="0" width="2" height="8" rx="3" fill="#00D9FF" />
+      <rect id="lang-seg-2" x="151.1" y="0" width="32.2" height="8" fill="#F7DF1E" />
+      <rect id="lang-seg-3" x="183.3" y="0" width="24.1" height="8" fill="#E34F26" />
+      <rect id="lang-seg-4" x="207.4" y="0" width="14" height="8" fill="#F59E0B" />
+      <rect id="lang-seg-5" x="221.4" y="0" width="5.2" height="8" fill="#A855F7" />
+      <rect id="lang-seg-6" x="226.6" y="0" width="2" height="8" rx="3" fill="#00D9FF" />
     </g>
 
     <!-- Individual Language Telemetry Rows (Auto-Updated from Live Repo Languages) -->
@@ -300,7 +300,7 @@
       <text id="lang-name-1" x="16" y="0" class="lang-name">TypeScript</text>
       <rect x="98" y="-6.5" width="78" height="5" rx="2.5" fill="#161C28" />
       <rect id="lang-bar-1" x="98" y="-6.5" width="51.7" height="5" rx="2.5" fill="#3178C6" />
-      <text id="lang-pct-1" x="228" y="0" class="lang-pct" fill="#F8FAFC">66.29%</text>
+      <text id="lang-pct-1" x="228" y="0" class="lang-pct" fill="#F8FAFC">66.26%</text>
     </g>
     <!-- 2. JavaScript (13.31%) -->
     <g id="lang-row-2" transform="translate(20, 96)">
@@ -308,15 +308,15 @@
       <text id="lang-name-2" x="16" y="0" class="lang-name">JavaScript</text>
       <rect x="98" y="-6.5" width="78" height="5" rx="2.5" fill="#161C28" />
       <rect id="lang-bar-2" x="98" y="-6.5" width="11" height="5" rx="2.5" fill="#F7DF1E" />
-      <text id="lang-pct-2" x="228" y="0" class="lang-pct">14.07%</text>
+      <text id="lang-pct-2" x="228" y="0" class="lang-pct">14.11%</text>
     </g>
     <!-- 3. HTML (10.78%) -->
     <g id="lang-row-3" transform="translate(20, 124)">
       <circle id="lang-dot-3" cx="5" cy="-4" r="4" fill="#E34F26" />
       <text id="lang-name-3" x="16" y="0" class="lang-name">HTML</text>
       <rect x="98" y="-6.5" width="78" height="5" rx="2.5" fill="#161C28" />
-      <rect id="lang-bar-3" x="98" y="-6.5" width="8.3" height="5" rx="2.5" fill="#E34F26" />
-      <text id="lang-pct-3" x="228" y="0" class="lang-pct">10.58%</text>
+      <rect id="lang-bar-3" x="98" y="-6.5" width="8.2" height="5" rx="2.5" fill="#E34F26" />
+      <text id="lang-pct-3" x="228" y="0" class="lang-pct">10.57%</text>
     </g>
     <!-- 4. Java (6.27%) -->
     <g id="lang-row-4" transform="translate(20, 152)">
